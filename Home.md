@@ -1,6 +1,6 @@
 Welcome to the Nahal-Zimri wiki!
 
-![](https://imgur.com/tfGGurJ)
+![dd](https://imgur.com/tfGGurJ)
 
 Nahal Zimmri is a seasonal stream in northern Jerusalem.
 The organization initiates many community events(eduction tours, cleaning events and more). 
