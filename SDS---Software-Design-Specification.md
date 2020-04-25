@@ -5,7 +5,9 @@
 **Name** - Sent a report
 
 **Brief Description** – It allowing the client to send a report including a picture from camera and related text. 
+
 **Actors** – guests/admin
+
 **Preconditions** – User login the system successfully
 
 ## Basic Flow
