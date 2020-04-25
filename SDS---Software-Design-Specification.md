@@ -2,7 +2,7 @@
 
 ***
 
-**Name** - Sent a report
+## **USE CASE NAME** - Sent a report
 
 **Brief Description** – It allowing the client to send a report including a picture from camera and related text. 
 
@@ -20,3 +20,7 @@
 **Alternate Flows** – x
 **Exception Flows** - x
 **Post Conditions ** – the client send the report successfully
+
+***
+
+## **USE CASE NAME** - Sent a report
