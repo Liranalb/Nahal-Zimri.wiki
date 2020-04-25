@@ -6,7 +6,7 @@
 
 **Brief Description** – It allows the client to send a report including a picture from camera and related text. 
 
-**Actors** – guests/admin
+**Actors** – Guest/Admin
 
 **Preconditions** – User login the system successfully
 
