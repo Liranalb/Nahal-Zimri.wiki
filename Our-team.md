@@ -1,5 +1,5 @@
 **This project has been created by:**
-* Zuria Rania
+* Tzuria Rania
 * Yinon Amosi
 * Ido Nissimian 
 * Rotem Levi
