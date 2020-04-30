@@ -7,3 +7,4 @@
 | Allow users to send reports | Functional  | App Database |
 | The app language is Hebrew | Non-Functional  | App Design |
 | The system design will match the organization logo and will be the same color| Non-Functional  | App Design |
+| User's reports will have to be approved by admin| Non-Functional  | App Database |
