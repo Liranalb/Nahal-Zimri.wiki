@@ -2,6 +2,6 @@
 * Tzuria Rania
 * Yinon Amosi
 * Ido Nissimian 
-* Rotem Levi
+* Rotem Levy
 * Liran Alboher
 
