@@ -14,13 +14,13 @@
 2. In manage reports page admin can see reports pending.
 3. Admin chooses the report wanted.
 4. In a new page admin can change the report
-5. Admin presses approve/delete button
+5. Admin presses approve button or delete button
 
 **Alternate Flows** – x
 
 **Exception Flows** - x
 
-**Post Conditions** – If approved, report and it's changes are added to the database.
+**Post Conditions** – If approved, report and it's changes are added to the database and showing on browsing page.
 
 ***
 
