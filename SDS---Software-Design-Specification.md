@@ -15,6 +15,7 @@
 3. Admin chooses the report wanted.
 4. In a new page admin can change the report
 5. Admin presses approve/delete button
+
 **Alternate Flows** – x
 
 **Exception Flows** - x
