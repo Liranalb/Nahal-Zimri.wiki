@@ -39,7 +39,27 @@
 
 **Exception Flows** - x
 
-**Post Conditions** – content and it's changes are added/deleted to/from the database and showing updated on browsing pages.
+**Post Conditions** – Content and it's changes are added/deleted to/from the database and showing updated on browsing pages.
+
+## **USE CASE NAME** - Event management
+**Brief Description** – It allows the Admin to add/delete events or change information about it.
+
+**Actors** – Admin
+
+**Preconditions** – Admin login the system successfully
+
+## Basic Flow
+1. When in homepage admin clicks on "manage events"
+2. In a new page admin can see all future events.
+3. Admin can search for events by date in calendar to change/delete or press add button to add a new event.
+3. Admin chooses the event to add/change/delete and does it.
+4. Admin presses a button to finish.
+
+**Alternate Flows** – x
+
+**Exception Flows** - x
+
+**Post Conditions** – Event and it's changes are added/deleted to/from the database and showing updated on event page.
 
 
 ***
