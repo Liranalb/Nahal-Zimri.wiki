@@ -72,3 +72,8 @@
 # 3. Project Architecture
 ***
 ![architecture pro](https://user-images.githubusercontent.com/64027915/81483178-c80dcb00-9244-11ea-8281-ed61eeb68931.jpeg)
+
+# 4. Class Diagram
+***
+
+![](https://github.com/Liranalb/Nahal-Zimri/blob/master/classDiagram.jpg)
