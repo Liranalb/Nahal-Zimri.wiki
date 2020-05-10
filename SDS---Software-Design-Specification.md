@@ -76,4 +76,4 @@
 # 4. Class Diagram
 ***
 
-![](https://github.com/Liranalb/Nahal-Zimri/blob/master/classDiagram.jpg)
+![classDiagram](https://user-images.githubusercontent.com/63252262/81494293-73079e80-92b0-11ea-9851-d4ace43fbd85.jpg)
