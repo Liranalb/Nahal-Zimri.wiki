@@ -67,7 +67,7 @@
 
 # 2. Risk Management
 ***
-![](https://user-images.githubusercontent.com/37271751/80287804-1ea2e180-873c-11ea-93b5-4fcfa1189a7f.jpg)
+![](https://user-images.githubusercontent.com/37271751/85168684-66914100-b273-11ea-9674-fbc56384cf8f.png)
 
 # 3. Project Architecture
 ***
